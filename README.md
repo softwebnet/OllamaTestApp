@@ -63,3 +63,11 @@ for each conversation, and persist session state using an appropriate store if
 conversations must survive restarts or span multiple application instances.
 Apply the application's normal authentication, authorization, logging, and
 rate-limiting policies to requests before invoking the agent.
+
+## Documentation maintenance
+
+Every implementation change must update the relevant README file(s) in the
+same change. This includes code, behavior, configuration, dependencies, build
+and test setup, and project workflow changes, regardless of size. See
+[.github/copilot-instructions.md](.github/copilot-instructions.md) for the
+repository's required Copilot documentation practices.
